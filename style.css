@@ -1,0 +1,121 @@
+/* --- Global Styles --- */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333; /* Dark text */
+    background-color: #f8f8f8; /* Light background */
+}
+
+/* --- 1. Header & Navigation --- */
+.main-header {
+    background-color: #004d40; /* Deep green/teal color for professionalism */
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+.phone-contact {
+    font-weight: bold;
+    color: #ffc107; /* Bright accent color */
+}
+
+/* --- 2. Hero Section --- */
+.hero-section {
+    background: url('hero_glass_bg.jpg') center/cover no-repeat;
+    height: 400px; /* Adjust height as needed */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+/* Dark overlay for better text readability */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); 
+}
+.hero-content {
+    z-index: 10;
+}
+.hero-content h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+.cta-button {
+    display: inline-block;
+    background-color: #ffc107;
+    color: #333;
+    padding: 10px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+.cta-button:hover {
+    background-color: #ffdb58;
+}
+
+/* --- 3. Product Grid --- */
+.product-grid {
+    padding: 50px 5%;
+    text-align: center;
+}
+.product-grid h2 {
+    color: #004d40;
+    margin-bottom: 30px;
+}
+.product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.product-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+/* --- 4. Footer --- */
+.main-footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 5%;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+/* --- Responsiveness (Mobile First) --- */
+@media (min-width: 768px) {
+    /* Layout for Desktops/Tablets */
+    .product-grid > div {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+    }
+    .product-card {
+        flex: 1;
+        max-width: 300px;
+    }
+}
